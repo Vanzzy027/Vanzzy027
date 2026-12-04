@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Evanson Kariuki (Evans) 👋</h1>
+<h1 align="center">Hi, I'm Evanson Kariuki (Evans)</h1>
 <h3 align="center">Fullstack Software Engineer · IoT Systems Specialist · Co-Founder @ <a href="https://britech.co.ke">Brivemarc Technologies</a></h3>
 
 <p align="center">
@@ -9,28 +9,28 @@
 
 ---
 
-## 👋 About Me
+## <img src="https://api.iconify.design/lucide/user.svg?color=%233fb950" width="22" height="22" alt=""/> About Me
 
 I'm a **Fullstack Software Engineer** based in **Nyeri, Kenya** (available remotely). I build **web, mobile and IoT systems** with React, TypeScript and Node.js, from client websites and POS systems to ESP32 firmware and real-time sensor dashboards.
 
-- 🏢 **Co-Founder · Fullstack Engineer & IoT Systems Specialist** at **[Brivemarc Technologies](https://britech.co.ke)** (Jan 2025 – Present). We're a Kenyan software company building websites, web apps, mobile apps, POS systems and custom business software.
-- 🎓 **BSc Information Technology** graduate, **University of Embu** (2021 – 2025), Second Class Honours.
-- 🧑‍💻 **Certified SERN Stack Software Engineer**, **Teach2Give** Software Engineering Bootcamp (2025).
-- 🌐 Portfolio: **[ekariuki.britech.co.ke](https://ekariuki.britech.co.ke)**
+- **Co-Founder · Fullstack Engineer & IoT Systems Specialist** at **[Brivemarc Technologies](https://britech.co.ke)** (Jan 2025 – Present). We're a Kenyan software company building websites, web apps, mobile apps, POS systems and custom business software.
+- **BSc Information Technology** graduate, **University of Embu** (2021 – 2025), Second Class Honours.
+- **Certified SERN Stack Software Engineer**, **Teach2Give** Software Engineering Bootcamp (2025).
+- **Portfolio:** [ekariuki.britech.co.ke](https://ekariuki.britech.co.ke)
 
 ---
 
-## 💼 What We Do at Brivemarc Technologies
+## <img src="https://api.iconify.design/lucide/briefcase.svg?color=%233fb950" width="22" height="22" alt=""/> What We Do at Brivemarc Technologies
 
 Web Development · Custom Software · Mobile Apps · SaaS · Database Development · Web Design · IoT Solutions · IT Consulting · Computer Networking
 
-👉 **[britech.co.ke](https://britech.co.ke)**
+Visit **[britech.co.ke](https://britech.co.ke)**
 
 ---
 
-## 🚀 Projects
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%233fb950" width="22" height="22" alt=""/> Projects
 
-### 🌍 Client Work (Brivemarc Technologies)
+### <img src="https://api.iconify.design/lucide/building-2.svg?color=%233fb950" width="18" height="18" alt=""/> Client Work (Brivemarc Technologies)
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
@@ -39,9 +39,9 @@ Web Development · Custom Software · Mobile Apps · SaaS · Database Developmen
 | **Jambo African Safaris** | Safari booking platform for East African tour packages. React + TypeScript frontend with SEO prerendering. Node/Express backend with Stripe payments, Google sign-in, refresh-token login, Redis rate limiting, Cloudinary uploads and email via Resend. | React · TypeScript · Vite · Tailwind · Express · MySQL · Redis · Stripe | [jamboafricansafari.com](https://jamboafricansafari.com) *(relaunching soon)* |
 | **Cousins Group App** | Savings and loans app for a family *chama*. Covers contributions, tiered member loans with guarantor and two-person approval, benevolence fund and fines. M-Pesa Daraja (C2B and B2C) integration. Ledger entries are never edited, only added, and every admin action is logged. Members' personal data is hidden from other members. | Flutter · Hono · TypeScript · MySQL · M-Pesa Daraja · Cloudinary | Private (client) |
 | **JM Healthcare Website** | Corporate website for a Kenyan healthcare company: services, company profile and contact. | React · Vite · Responsive Design | [jmhealthcareltd.co.ke](https://jmhealthcareltd.co.ke) |
-| **Smart Greenhouse: School Living Lab** | Automated greenhouse for a secondary school's agriculture lab. ESP32 sensors stream soil moisture, temperature and humidity to a real-time dashboard, and the pump switches on automatically below the dry threshold. Includes manual watering, emergency stop, sensor calibration, event logs and **secure remote access**. | ESP32 · Firebase Realtime DB · JavaScript | [Screenshots](#-smart-greenhouse-dashboard) · access restricted |
+| **Smart Greenhouse: School Living Lab** | Automated greenhouse for a secondary school's agriculture lab. ESP32 sensors stream soil moisture, temperature and humidity to a real-time dashboard, and the pump switches on automatically below the dry threshold. Includes manual watering, emergency stop, sensor calibration, event logs and **secure remote access**. | ESP32 · Firebase Realtime DB · JavaScript | [Screenshots](#smart-greenhouse-dashboard) · access restricted |
 
-### 🔌 IoT & Embedded Systems
+### <img src="https://api.iconify.design/lucide/cpu.svg?color=%233fb950" width="18" height="18" alt=""/> IoT & Embedded Systems
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
@@ -52,7 +52,7 @@ Web Development · Custom Software · Mobile Apps · SaaS · Database Developmen
 | **Smart Lighting System** | Occupancy-triggered lighting automation using PIR sensors and relays, controlled over MQTT. | ESP32 · MQTT · PIR · Relays | — |
 | **TerraNurture** | Smart soil-moisture management for automated irrigation. | IoT · JavaScript | [Repo](https://github.com/Vanzzy027/TerraNurture) |
 
-#### 🌱 Smart Greenhouse Dashboard
+#### Smart Greenhouse Dashboard
 
 <p align="center">
   <img src="assets/greenhouse/desktop.png" alt="Smart Greenhouse dashboard on desktop: soil moisture, irrigation control, system status and learning modules" width="68%"/>
@@ -61,14 +61,14 @@ Web Development · Custom Software · Mobile Apps · SaaS · Database Developmen
 </p>
 <p align="center"><sub>Local dashboard (left) and remote-access view (right). The live system is password-protected.</sub></p>
 
-### 📱 Mobile Apps
+### <img src="https://api.iconify.design/lucide/smartphone.svg?color=%233fb950" width="18" height="18" alt=""/> Mobile Apps
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
 | **Conder Assist** | Field-sales assistant for bank sales reps so nothing gets forgotten: contacts, opportunities, follow-ups with exact-time reminders, and call/WhatsApp from one tap. Data stays on the phone, encrypted with SQLCipher, behind a PIN or fingerprint lock, with encrypted backups. | Flutter · Riverpod · go_router · Drift (SQLCipher) · Android Keystore | Private |
 | **Smart Meal Planning App** *(in progress)* | AI-assisted meal planner that generates grocery lists from your weekly plan. | React Native · Expo · Firebase · AI | — |
 
-### 🌐 Web & Software
+### <img src="https://api.iconify.design/lucide/app-window.svg?color=%233fb950" width="18" height="18" alt=""/> Web & Software
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
@@ -77,11 +77,11 @@ Web Development · Custom Software · Mobile Apps · SaaS · Database Developmen
 | **P4L Restaurant Management System** | Teach2Give team project (3 developers): restaurant ordering system with a customer storefront, cart and dashboards. I built authentication, users, restaurants, email notifications and the API middleware. | React · TypeScript · Vite · Hono · SQL Server | [Frontend](https://github.com/Vanzzy027/P4L-Restaurant-Management-System) |
 | **Learning Management System** | Student records, online quizzes and grading for academic institutions. | React · Node.js · MySQL | — |
 
-➡️ See full case studies on my **[portfolio](https://ekariuki.britech.co.ke/projects)**.
+See full case studies on my **[portfolio](https://ekariuki.britech.co.ke/projects)**.
 
 ---
 
-## 🎓 Education & Certifications
+## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%233fb950" width="22" height="22" alt=""/> Education & Certifications
 
 | Credential | Institution | Year |
 | :--- | :--- | :--- |
@@ -92,14 +92,14 @@ Web Development · Custom Software · Mobile Apps · SaaS · Database Developmen
 
 ---
 
-## 💡 Leadership & Community
+## <img src="https://api.iconify.design/lucide/users.svg?color=%233fb950" width="22" height="22" alt=""/> Leadership & Community
 
-- 🤖 **IoT & Robotics Organizer**, GDG on Campus University of Embu (2024 – 2025). Ran ESP32, sensor and MQTT workshops and mentored students in embedded systems.
-- 💻 **Co-founder & Vice Chairperson**, Code & Tech Society: a student-led community focused on coding culture, collaboration and real-world projects.
+- **IoT & Robotics Organizer**, GDG on Campus University of Embu (2024 – 2025). Ran ESP32, sensor and MQTT workshops and mentored students in embedded systems.
+- **Co-founder & Vice Chairperson**, Code & Tech Society: a student-led community focused on coding culture, collaboration and real-world projects.
 
 ---
 
-## 💻 Tech Stack
+## <img src="https://api.iconify.design/lucide/code-xml.svg?color=%233fb950" width="22" height="22" alt=""/> Tech Stack
 
 **Frontend**<br/>
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -155,7 +155,7 @@ Web Development · Custom Software · Mobile Apps · SaaS · Database Developmen
 
 ---
 
-## 🤝 Let's Work Together
+## <img src="https://api.iconify.design/lucide/handshake.svg?color=%233fb950" width="22" height="22" alt=""/> Let's Work Together
 
 | | |
 | :--- | :--- |
@@ -166,7 +166,7 @@ Web Development · Custom Software · Mobile Apps · SaaS · Database Developmen
 
 ---
 
-## 🌐 Socials
+## <img src="https://api.iconify.design/lucide/at-sign.svg?color=%233fb950" width="22" height="22" alt=""/> Socials
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ekariuki.britech.co.ke)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evanson-kariuki-252545350)
@@ -178,7 +178,7 @@ Web Development · Custom Software · Mobile Apps · SaaS · Database Developmen
 
 ---
 
-## 📊 GitHub Stats
+## <img src="https://api.iconify.design/lucide/activity.svg?color=%233fb950" width="22" height="22" alt=""/> GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Vanzzy027&theme=shadow_green&include_all_commits=true&count_private=true" alt="GitHub stats"/>
@@ -190,9 +190,9 @@ Web Development · Custom Software · Mobile Apps · SaaS · Database Developmen
 
 ---
 
-## ⚡ Fun Fact
+## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%233fb950" width="22" height="22" alt=""/> Fun Fact
 
-When I'm not coding, you'll find me watching **football**, listening to **music**, or unwinding with a good movie. ⚽🎧🎬
+When I'm not coding, you'll find me watching **football**, listening to **music**, or unwinding with a good movie.
 
 <p align="center">
   <img src="https://visitcount.itsvg.in/api?id=Vanzzy027&icon=0&color=0" alt="Visitor count"/>
